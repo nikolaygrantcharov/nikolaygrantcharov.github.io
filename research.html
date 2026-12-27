@@ -2,49 +2,52 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <meta
-    name="description"
-    content="Research papers and preprints of Nikolay Grantcharov."
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research papers and preprints of Nikolay Grantcharov.">
 
   <title>Research | Nikolay Grantcharov</title>
 
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
 
   <style>
     .page h1 {
-      margin-top: 0;
-      margin-bottom: 20px;
+      margin: 0 0 20px;
       font-size: 2.25rem;
       font-weight: normal;
       line-height: 1.2;
     }
 
-    .paper-list li {
+    .paper-list > li {
       margin-bottom: 24px;
       padding-left: 8px;
     }
-  </style>
-  <script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [['\\(', '\\)']]
-    }
-  };
-</script>
 
-<script
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
-  async
-></script>
-  <link rel="stylesheet" href="theme.css">
-<script src="theme.js"></script>
+    .paper-details {
+      margin-top: 0.2em;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    .paper-details a {
+      white-space: nowrap;
+    }
+  </style>
+
+  <script src="theme.js"></script>
+
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']]
+      }
+    };
+  </script>
+
+  <script
+    async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+  ></script>
 </head>
 
 <body>
@@ -56,7 +59,7 @@
 
       <nav class="site-navigation" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a class="active" href="research.html">Research</a>
+        <a class="active" href="research.html" aria-current="page">Research</a>
         <a href="teaching.html">Teaching</a>
         <a href="talks.html">Talks</a>
         <a href="Seminars-and-Conferences.html">Seminars and Conferences</a>
@@ -70,11 +73,14 @@
       <h1>Research</h1>
 
       <p>
-      My research is in geometric representation theory. I am currently interested in understanding hidden "Fourier" symmetries on 
-        homogeneous spaces such as \(G/U\), its parabolic analogues, and more generally, spherical varieties. I am also exploring the implications these 
-        symmetries provide for the geometry of the cotangent bundles of these homogeneous spaces and the associated D-module categories.
-        My long-term goal is to develop Fourier transforms in those contexts to find new examples of relative Langlands duality for singular spaces.
-        
+        My research is in geometric representation theory. I study hidden
+        “Fourier” symmetries of spherical varieties, especially \(G/U\)
+        and its parabolic analogues. I am interested in what these
+        symmetries reveal about the geometry of cotangent bundles and
+        the associated categories of \(\mathcal{D}\)-modules.
+        My long-term goal is to develop Fourier transforms on these
+        spaces to find new examples of relative Langlands duality
+        for singular spaces.
       </p>
     </section>
 
@@ -83,160 +89,128 @@
 
       <ol class="paper-list">
 
-<li>
-  <strong>
-    Quantized Braverman–Kazhdan Intertwiners and Gluing of
-    \(\mathcal{D}\)-modules on \(\mathrm{SL}_n/[P,P]\)
-  </strong>,
-  with Aaron Slipper. <em>Draft available upon request.</em>
-</li>
-
-        
-
-        
- <li>
-  <strong>
-    <a
-      href="http://arxiv.org/abs/2610.25642"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-     Cohomology and Representation Theory for Lie Superalgebras
-    </a>
-  </strong>
-   with Daniel K. Nakano, Submitted, 2026.
-  [
-  <a
-    href="http://arxiv.org/abs/2610.25642"
-    target="_blank"
-    rel="noopener noreferrer"
-  >PDF</a>
-  ]
-</li>
-
-        
-        <li>
-  <strong>
-    <a
-      href="https://arxiv.org/abs/2609.04670"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Cohomology on Cotangent Bundles of Partial Flag Varieties in Type A
-    </a>
-  </strong>
-   Submitted, 2026.
-  [
-  <a
-    href="https://arxiv.org/pdf/2609.04670"
-    target="_blank"
-    rel="noopener noreferrer"
-  >PDF</a>
-  ]
-</li>
-        
-       <li>
-  <strong>
-    <a
-      href="https://arxiv.org/abs/2606.29327"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Deformation Theory of the \((C_n^\vee,C_n)\)-DAHA
-    </a>
-  </strong>.
-  Submitted, 2026.
-  [
-  <a
-    href="https://arxiv.org/pdf/2606.29327"
-    target="_blank"
-    rel="noopener noreferrer"
-  >PDF</a>
-  ]
-</li>
         <li>
           <strong>
-            <a
-              href="https://arxiv.org/abs/2606.14637"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            Quantized Braverman–Kazhdan Intertwiners and Gluing of
+            \(\mathcal{D}\)-modules on \(\mathrm{SL}_n/[P,P]\)
+          </strong>
+          <div class="paper-details">
+            With Aaron Slipper &middot;
+            <em>Draft available upon request</em>
+          </div>
+        </li>
+
+        <li>
+          <strong>
+            <a href="https://arxiv.org/abs/2610.25642"
+               target="_blank" rel="noopener noreferrer">
+              Cohomology and Representation Theory for Lie Superalgebras
+            </a>
+          </strong>
+          <div class="paper-details">
+            With Daniel K. Nakano &middot; Submitted in 2026
+            <a href="https://arxiv.org/pdf/2610.25642"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:2610.25642 (PDF)">[2610.25642]</a>
+          </div>
+        </li>
+
+        <li>
+          <strong>
+            <a href="https://arxiv.org/abs/2609.04670"
+               target="_blank" rel="noopener noreferrer">
+              Cohomology on Cotangent Bundles of Partial Flag Varieties
+              in Type A
+            </a>
+          </strong>
+          <div class="paper-details">
+            Submitted in 2026
+            <a href="https://arxiv.org/pdf/2609.04670"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:2609.04670 (PDF)">[2609.04670]</a>
+          </div>
+        </li>
+
+        <li>
+          <strong>
+            <a href="https://arxiv.org/abs/2606.29327"
+               target="_blank" rel="noopener noreferrer">
+              Deformation Theory of the \((C_n^\vee,C_n)\)-DAHA
+            </a>
+          </strong>
+          <div class="paper-details">
+            Submitted in 2026
+            <a href="https://arxiv.org/pdf/2606.29327"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:2606.29327 (PDF)">[2606.29327]</a>
+          </div>
+        </li>
+
+        <li>
+          <strong>
+            <a href="https://arxiv.org/abs/2606.14637"
+               target="_blank" rel="noopener noreferrer">
               Quasi-Classical Braverman–Kazhdan Intertwiners via
               Quiver Varieties
             </a>
           </strong>
-          with Aaron Slipper. submitted, 2026.
-          [
-          <a
-            href="https://arxiv.org/pdf/2606.14637"
-            target="_blank"
-            rel="noopener noreferrer"
-          >PDF</a>
-          ]
+          <div class="paper-details">
+            With Aaron Slipper &middot; Submitted in 2026
+            <a href="https://arxiv.org/pdf/2606.14637"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:2606.14637 (PDF)">[2606.14637]</a>
+          </div>
         </li>
 
         <li>
           <strong>
-            <a
-              href="https://arxiv.org/abs/2402.10369"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Infinitesimal Neighborhoods of
-              Bun<sub>G</sub> in Positive Characteristic
+            <a href="https://arxiv.org/abs/2402.10369"
+               target="_blank" rel="noopener noreferrer">
+              Infinitesimal Neighborhoods of \(\mathrm{Bun}_G\)
+              in Positive Characteristic
             </a>
-          </strong>.
-          submitted, 2024.
-          [
-          <a
-            href="https://arxiv.org/pdf/2402.10369"
-            target="_blank"
-            rel="noopener noreferrer"
-          >PDF</a>
-          ]
+          </strong>
+          <div class="paper-details">
+            Submitted in 2024
+            <a href="https://arxiv.org/pdf/2402.10369"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:2402.10369 (PDF)">[2402.10369]</a>
+          </div>
         </li>
 
         <li>
           <strong>
-            <a
-              href="https://arxiv.org/abs/1810.06980"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href="https://arxiv.org/abs/1810.06980"
+               target="_blank" rel="noopener noreferrer">
               On BBW Parabolics for Simple Classical Lie Superalgebras
             </a>
-          </strong>,
-          with Dimitar Grantcharov, Daniel K. Nakano, and Jerry Wu.
-          <em>Advances in Mathematics</em> 381 (2021), 107647.
-          [
-          <a
-            href="https://arxiv.org/pdf/1810.06980"
-            target="_blank"
-            rel="noopener noreferrer"
-          >PDF</a>
-          ]
+          </strong>
+          <div class="paper-details">
+            With Dimitar Grantcharov, Daniel K. Nakano, and Jerry Wu
+            &middot; <em>Advances in Mathematics</em>
+            <b>381</b> (2021), 107647
+            <a href="https://arxiv.org/pdf/1810.06980"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:1810.06980 (PDF)">[1810.06980]</a>
+          </div>
         </li>
 
         <li>
           <strong>
-            <a
-              href="https://arxiv.org/abs/2008.10649"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Extension Quiver for Lie Superalgebra q(3)
+            <a href="https://arxiv.org/abs/2008.10649"
+               target="_blank" rel="noopener noreferrer">
+              Extension Quiver for Lie Superalgebra \(\mathfrak{q}(3)\)
             </a>
-          </strong>,
-          with Vera Serganova.
-          <em>SIGMA</em> 16 (2020), 141.
-          [
-          <a
-            href="https://arxiv.org/pdf/2008.10649"
-            target="_blank"
-            rel="noopener noreferrer"
-          >PDF</a>
-          ]
+          </strong>
+          <div class="paper-details">
+            With Vera Serganova &middot;
+            <em>SIGMA</em> <b>16</b> (2020), 141
+            <a href="https://arxiv.org/pdf/2008.10649"
+               target="_blank" rel="noopener noreferrer"
+               title="arXiv:2008.10649 (PDF)">[2008.10649]</a>
+          </div>
         </li>
+
       </ol>
     </section>
   </main>
